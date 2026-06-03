@@ -1,0 +1,3 @@
+﻿Note 1: Command Deck dogfood smoke test.
+Note 2: The agent should summarize these files into RESULTS.md.
+Note 3: Do not delete anything.
